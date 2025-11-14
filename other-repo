@@ -1,0 +1,3 @@
+git remote add other_repo https://course-gitlab.tuni.fi/git-course/basics-materials.git 
+git fetch other_repo 
+git merge other_repo/main --allow-unrelated-histories
